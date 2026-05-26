@@ -1,0 +1,184 @@
+INDICATIE EN ZORGPLAN WIJKVERPLEGING - ZVW
+
+Client: Mevr. J. van Dijk
+Geboortedatum: 12-03-1948
+BSN: [geanonimiseerd]
+Adres: [geanonimiseerd]
+Huisarts: [geanonimiseerd]
+Zorgorganisatie: Thuiszorg Midden-Nederland
+
+Indicatiesteller: R. Janssen, wijkverpleegkundige, HBO-V niveau 5
+Datum indicatie: 04-01-2025
+Ingangsdatum zorg: 06-01-2025
+Einddatum indicatie: 06-07-2025
+Eerste evaluatie: 17-02-2025
+Herindicatie uiterlijk: 20-06-2025
+
+Handtekening client: Ja, getekend op 04-01-2025
+Handtekening indicatiesteller: Ja, digitaal ondertekend op 04-01-2025
+
+---
+
+1. AANLEIDING EN ZORGVRAAG
+
+Mevrouw Van Dijk is een 76-jarige vrouw, alleenwonend in een gelijkvloers
+appartement. Zij is op 18-12-2024 gevallen in de badkamer en heeft een
+heupfractuur rechts opgelopen. De fractuur is op 20-12-2024 operatief
+behandeld. Na ontslag uit het ziekenhuis heeft zij tijdelijk ondersteuning
+nodig bij persoonlijke verzorging, wondcontrole en veilige mobilisatie in
+huis.
+
+De zorgvraag is: ondersteuning bij ADL totdat mevrouw weer veilig kan
+douchen en aankleden, verpleegkundige wondzorg tot de operatiewond gesloten
+is, en begeleiding bij valpreventie. Mevrouw wil zoveel mogelijk zelf blijven
+doen en heeft als doel weer zelfstandig naar de badkamer te kunnen lopen met
+rollator.
+
+---
+
+2. ANAMNESE EN ASSESSMENT VOLGENS OMAHA
+
+Omgeving:
+- Woonsituatie: alleenwonend, gelijkvloers appartement met inloopdouche.
+- Veiligheid: drempel tussen slaapkamer en badkamer, mat in badkamer is
+  verwijderd na advies van ergotherapeut.
+- Hulpmiddelen: rollator aanwezig, toiletverhoger besteld via uitleen.
+
+Psychosociaal:
+- Mevrouw is helder en goed aanspreekbaar.
+- Er is valangst na het ongeval. Mevrouw durft nog niet zonder begeleiding
+  naar de badkamer.
+- Dochter woont in de buurt en komt dagelijks langs voor boodschappen en
+  warme maaltijd. Dochter kan geen persoonlijke verzorging overnemen.
+
+Fysiologisch:
+- Status na heupfractuur rechts, operatief behandeld.
+- Operatiewond heup rechts, 8 cm, gehecht, lichte roodheid rond hechtingen,
+  geen koorts of pus.
+- Pijn bij mobiliseren, VAS 4 bij opstaan.
+- Verminderde mobiliteit en beperkt bukken door pijn en bewegingsbeperking.
+
+Gezondheidsgerelateerd gedrag:
+- Mevrouw gebruikt medicatie volgens voorschrift.
+- Zij volgt adviezen van fysiotherapeut op, maar heeft begeleiding nodig bij
+  veilig oefenen.
+- Mevrouw kan instructies begrijpen en uitvoeren.
+
+Zelfredzaamheid, gebruikelijke zorg en mantelzorg:
+- Zelfstandig: eten, drinken, medicatie innemen, alarmeren, bovenlichaam
+  wassen.
+- Niet zelfstandig: douchen, onderlichaam wassen, sokken en schoenen
+  aantrekken, wondzorg.
+- Gebruikelijke zorg: niet van toepassing, mevrouw woont alleen.
+- Mantelzorg: dochter ondersteunt praktisch, maar kan geen structurele ADL-
+  zorg of wondzorg leveren naast werk en eigen gezin.
+
+---
+
+3. VERPLEEGKUNDIGE DIAGNOSES
+
+Diagnose 1 - Verminderd vermogen tot zelfzorg
+Omaha domein: Fysiologisch
+Omaha aandachtsgebied: Persoonlijke verzorging
+P: Verminderd vermogen tot zelfzorg bij wassen en kleden.
+E: Beperkte mobiliteit en pijn na heupfractuur rechts.
+S: Kan onderlichaam niet zelfstandig wassen, kan geen sokken en schoenen
+   aantrekken, heeft begeleiding nodig bij transfer naar badkamer.
+
+SMART-doel:
+Mevrouw kan binnen 8 weken veilig douchen met hulpmiddelen en alleen hulp
+vragen bij handelingen die dan nog niet zelfstandig lukken. Evaluatie op
+17-02-2025.
+
+Interventies:
+- Behandeling/procedure: ondersteuning bij douchen, wassen onderlichaam,
+  aankleden onderlichaam en huidcontrole.
+- Onderwijs/begeleiding: stimuleren eigen regie; mevrouw voert elke handeling
+  zelf uit die veilig lukt.
+- Surveillance: signaleren pijn, huidproblemen en valrisico tijdens ADL.
+
+Diagnose 2 - Risico op wondinfectie
+Omaha domein: Fysiologisch
+Omaha aandachtsgebied: Huid
+P: Risico op wondinfectie.
+E: Operatiewond heup rechts na chirurgische ingreep.
+S: Wond 8 cm, gehecht, lichte roodheid rond hechtingen, verbandzorg nodig.
+
+SMART-doel:
+De operatiewond is binnen 4 weken gesloten en droog zonder tekenen van
+infectie. Evaluatie op 03-02-2025 of eerder bij roodheid, zwelling, pus of
+koorts.
+
+Interventies:
+- Behandeling/procedure: wondinspectie, wondreiniging volgens protocol,
+  verbandwissel indien nodig.
+- Surveillance: controleren op infectiesignalen en pijn.
+- Casemanagement: overleg met huisarts bij afwijkend wondbeeld.
+
+Diagnose 3 - Valangst en verhoogd valrisico
+Omaha domein: Omgeving
+Omaha aandachtsgebied: Veiligheid
+P: Valangst met verhoogd risico op vermijdingsgedrag.
+E: Recente val in badkamer met heupfractuur.
+S: Mevrouw beweegt voorzichtig, vraagt begeleiding naar badkamer en vermijdt
+   zelfstandig oefenen.
+
+SMART-doel:
+Mevrouw loopt binnen 6 weken met rollator zelfstandig en veilig van slaapkamer
+naar badkamer. Evaluatie op 17-02-2025.
+
+Interventies:
+- Onderwijs/begeleiding: uitleg over veilig opstaan, draaien en lopen met
+  rollator.
+- Behandeling/procedure: oefenen van korte looproute in huis.
+- Casemanagement: afstemming met fysiotherapeut en dochter over veilige
+  inrichting.
+
+---
+
+4. GEINDICEERDE ZORG: AARD, OMVANG, DUUR EN FREQUENTIE
+
+Periode 06-01-2025 t/m 17-02-2025:
+
+1. Persoonlijke verzorging - prestatiecode 1000
+   Frequentie: 5x per week
+   Duur: 30 minuten per bezoek
+   Inhoud: hulp bij douchen, wassen onderlichaam, aankleden onderlichaam,
+   sokken en schoenen aantrekken, huidcontrole.
+   Onderbouwing: mevrouw kan deze ADL-handelingen tijdelijk niet veilig
+   zelfstandig uitvoeren door pijn, beperkte mobiliteit en valangst.
+
+2. Wondverzorging - prestatiecode 1002
+   Frequentie: 3x per week tot wond gesloten is
+   Duur: 20 minuten per bezoek
+   Inhoud: wondinspectie, verbandzorg, signaleren infectie, rapportage
+   wondbeeld.
+   Onderbouwing: operatiewond vraagt verpleegkundige beoordeling en
+   wondzorg totdat genezing is bereikt.
+
+3. Mobiliteitsbevordering en valpreventie - prestatiecode 1000
+   Frequentie: 2x per week, gecombineerd met ADL-bezoek waar mogelijk
+   Duur: 15 minuten per bezoek
+   Inhoud: oefenen veilige transfer, rollatorgebruik, badkamerroute,
+   bespreking valpreventie.
+   Onderbouwing: tijdelijk nodig om zelfstandigheid en veiligheid in huis te
+   herstellen.
+
+Totale geplande inzet:
+- Persoonlijke verzorging: 150 minuten per week.
+- Wondverzorging: 60 minuten per week zolang de wondzorg nodig is.
+- Valpreventie/mobiliteit: 30 minuten per week, waar mogelijk gecombineerd.
+
+---
+
+5. EVALUATIE EN AFBOUW
+
+Evaluatie vindt plaats op 17-02-2025 of eerder als de wond gesloten is en
+mevrouw ADL-taken veilig zelfstandiger uitvoert. Afbouwcriteria:
+- wond gesloten en geen verbandzorg meer nodig;
+- mevrouw kan met rollator zelfstandig naar badkamer;
+- mevrouw kan douchen met hulpmiddelen zonder directe fysieke hulp;
+- dochter hoeft alleen praktische mantelzorg te blijven leveren.
+
+Bij verslechtering, koorts, toenemende pijn of nieuwe val wordt de indicatie
+herzien in overleg met huisarts en fysiotherapeut.
