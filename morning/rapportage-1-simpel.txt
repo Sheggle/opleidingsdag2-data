@@ -1,0 +1,249 @@
+Behandeldatum: 06-01-2025
+Zorgverlener: M. de Wit (verpleegkundige niveau 5)
+Handeling: wondverzorging rechteronderbeen; verband vervangen.
+Observatie: Bloeddruk stabiel: 132/78.
+
+Behandeldatum: 07-01-2025
+Zorgverlener: K. van den Berg (verpleegkundige niveau 4)
+Handeling: insulinecontrole en subcutane injectie toegediend.
+Observatie: Wond ziet er rustig uit, geen tekenen van infectie.
+
+Behandeldatum: 08-01-2025
+Zorgverlener: J. Koster (verpleegkundige niveau 5)
+Handeling: wondverzorging rechteronderbeen; verband vervangen.
+Observatie: Geen bijzonderheden.
+
+Behandeldatum: 09-01-2025
+Zorgverlener: K. van den Berg (verpleegkundige niveau 4)
+Handeling: compressietherapie beide onderbenen; zwachtels aangelegd.
+Observatie: Huid oogt droog; hydraterende crème geadviseerd.
+
+Behandeldatum: 10-01-2025
+Zorgverlener: K. van den Berg (verpleegkundige niveau 4)
+Handeling: bloeddrukmeting en polsfrequentie gecontroleerd.
+Observatie: Huid oogt droog; hydraterende crème geadviseerd.
+
+Behandeldatum: 12-01-2025
+Zorgverlener: K. van den Berg (verpleegkundige niveau 4)
+Handeling: ADL-begeleiding; hulp bij wassen en aankleden.
+Observatie: Cliënt klaagt over vermoeidheid; rustmoment ingepland.
+
+Behandeldatum: 14-01-2025
+Zorgverlener: L. Visser (verpleegkundige niveau 5)
+Handeling: pijnmedicatie geëvalueerd; dosering aangepast in overleg met huisarts.
+Observatie: Cliënt voelt zich redelijk.
+
+Behandeldatum: 16-01-2025
+Zorgverlener: T. de Vries (verzorgende IG)
+Handeling: katheterverzorging; urinezak geleegd en verwisseld.
+Observatie: Cliënt voelt zich redelijk.
+
+Behandeldatum: 17-01-2025
+Zorgverlener: T. de Vries (verzorgende IG)
+Handeling: wondverzorging rechterbovenbeen; wond geïnspecteerd.
+Observatie: Wond ziet er rustig uit, geen tekenen van infectie.
+
+Behandeldatum: 19-01-2025
+Zorgverlener: M. de Wit (verpleegkundige niveau 5)
+Handeling: medicatie toegediend volgens voorschrift.
+Observatie: Cliënt geeft aan meer mobiel te zijn geworden.
+
+Behandeldatum: 21-01-2025
+Zorgverlener: L. Visser (verpleegkundige niveau 5)
+Handeling: bloeddrukmeting en polsfrequentie gecontroleerd.
+Observatie: Dochter aanwezig; familieoverleg gevoerd.
+
+Behandeldatum: 22-01-2025
+Zorgverlener: J. Koster (verpleegkundige niveau 5)
+Handeling: wondverzorging rechterbovenbeen; wond geïnspecteerd.
+Observatie: Huid oogt droog; hydraterende crème geadviseerd.
+
+Behandeldatum: 24-01-2025
+Zorgverlener: T. de Vries (verzorgende IG)
+Handeling: begeleiding bij mobilisatie; looptraining met rollator.
+Observatie: Lichte roodheid rondom stoma, blijft geobserveerd.
+
+Behandeldatum: 30-01-2025
+Zorgverlener: L. Visser (verpleegkundige niveau 5)
+Handeling: wondspoeling en verband aangelegd.
+Observatie: Lichte roodheid rondom stoma, blijft geobserveerd.
+
+Behandeldatum: 01-02-2025
+Zorgverlener: M. de Wit (verpleegkundige niveau 5)
+Handeling: oogdruppels toegediend; beide ogen.
+Observatie: Lichte roodheid rondom stoma, blijft geobserveerd.
+
+Behandeldatum: 02-02-2025
+Zorgverlener: J. Koster (verpleegkundige niveau 5)
+Handeling: katheterverzorging; urinezak geleegd en verwisseld.
+Observatie: Dochter aanwezig; familieoverleg gevoerd.
+
+Behandeldatum: 04-02-2025
+Zorgverlener: S. Jansen (verpleegkundige niveau 5)
+Handeling: medicatie toegediend volgens voorschrift.
+Observatie: Cliënt geeft aan meer mobiel te zijn geworden.
+
+Behandeldatum: 05-02-2025
+Zorgverlener: H. Bakker (verpleegkundig specialist)
+Handeling: bloeddrukmeting en polsfrequentie gecontroleerd.
+Observatie: Wond ziet er rustig uit, geen tekenen van infectie.
+
+Behandeldatum: 06-02-2025
+Zorgverlener: K. van den Berg (verpleegkundige niveau 4)
+Handeling: insulinecontrole en subcutane injectie toegediend.
+Observatie: Dochter aanwezig; familieoverleg gevoerd.
+
+Behandeldatum: 08-02-2025
+Zorgverlener: H. Bakker (verpleegkundig specialist)
+Handeling: decubituspreventie; houdingsadvies gegeven.
+Observatie: Huid oogt droog; hydraterende crème geadviseerd.
+
+Behandeldatum: 09-02-2025
+Zorgverlener: T. de Vries (verzorgende IG)
+Handeling: oogdruppels toegediend; beide ogen.
+Observatie: Geen bijzonderheden.
+
+Behandeldatum: 10-02-2025
+Zorgverlener: L. Visser (verpleegkundige niveau 5)
+Handeling: pijnmedicatie geëvalueerd; dosering aangepast in overleg met huisarts.
+Observatie: Cliënt geeft aan meer mobiel te zijn geworden.
+
+Behandeldatum: 12-02-2025
+Zorgverlener: H. Bakker (verpleegkundig specialist)
+Handeling: wondverzorging rechterbovenbeen; wond geïnspecteerd.
+Observatie: Lichte roodheid rondom stoma, blijft geobserveerd.
+
+Behandeldatum: 14-02-2025
+Zorgverlener: K. van den Berg (verpleegkundige niveau 4)
+Handeling: wondspoeling en verband aangelegd.
+Observatie: Dochter aanwezig; familieoverleg gevoerd.
+
+Behandeldatum: 16-02-2025
+Zorgverlener: A. Peters (verpleegkundige niveau 4)
+Handeling: insulinecontrole en subcutane injectie toegediend.
+Observatie: Bloeddruk stabiel: 132/78.
+
+Behandeldatum: 17-02-2025
+Zorgverlener: K. van den Berg (verpleegkundige niveau 4)
+Handeling: bloeddrukmeting en polsfrequentie gecontroleerd.
+Observatie: Huid oogt droog; hydraterende crème geadviseerd.
+
+Behandeldatum: 25-02-2025
+Zorgverlener: J. Koster (verpleegkundige niveau 5)
+Handeling: decubituspreventie; houdingsadvies gegeven.
+Observatie: Cliënt klaagt over vermoeidheid; rustmoment ingepland.
+
+Behandeldatum: 27-02-2025
+Zorgverlener: T. de Vries (verzorgende IG)
+Handeling: compressietherapie beide onderbenen; zwachtels aangelegd.
+Observatie: Cliënt voelt zich redelijk.
+
+Behandeldatum: 01-03-2025
+Zorgverlener: M. de Wit (verpleegkundige niveau 5)
+Handeling: pijnmedicatie geëvalueerd; dosering aangepast in overleg met huisarts.
+Observatie: Geen bijzonderheden.
+
+Behandeldatum: 02-03-2025
+Zorgverlener: S. Jansen (verpleegkundige niveau 5)
+Handeling: wondspoeling en verband aangelegd.
+Observatie: Cliënt voelt zich redelijk.
+
+Behandeldatum: 04-03-2025
+Zorgverlener: M. de Wit (verpleegkundige niveau 5)
+Handeling: stoma-verzorging; plaat en zak vervangen.
+Observatie: Pijn scoort 3 op de NRS-schaal.
+
+Behandeldatum: 06-03-2025
+Zorgverlener: H. Bakker (verpleegkundig specialist)
+Handeling: controle vitale functies uitgevoerd.
+Observatie: Geen bijzonderheden.
+
+Behandeldatum: 07-03-2025
+Zorgverlener: H. Bakker (verpleegkundig specialist)
+Handeling: pijnmedicatie geëvalueerd; dosering aangepast in overleg met huisarts.
+Observatie: Cliënt geeft aan meer mobiel te zijn geworden.
+
+Behandeldatum: 08-03-2025
+Zorgverlener: H. Bakker (verpleegkundig specialist)
+Handeling: stoma-verzorging; plaat en zak vervangen.
+Observatie: Cliënt voelt zich redelijk.
+
+Behandeldatum: 10-03-2025
+Zorgverlener: L. Visser (verpleegkundige niveau 5)
+Handeling: bloeddrukmeting en polsfrequentie gecontroleerd.
+Observatie: Bloeddruk stabiel: 132/78.
+
+Behandeldatum: 11-03-2025
+Zorgverlener: M. de Wit (verpleegkundige niveau 5)
+Handeling: oogdruppels toegediend; beide ogen.
+Observatie: Bloeddruk stabiel: 132/78.
+
+Behandeldatum: 12-03-2025
+Zorgverlener: S. Jansen (verpleegkundige niveau 5)
+Handeling: medicatie toegediend volgens voorschrift.
+Observatie: Cliënt voelt zich redelijk.
+
+Behandeldatum: 13-03-2025
+Zorgverlener: T. de Vries (verzorgende IG)
+Handeling: ADL-begeleiding; hulp bij wassen en aankleden.
+Observatie: Geen bijzonderheden.
+
+Behandeldatum: 14-03-2025
+Zorgverlener: T. de Vries (verzorgende IG)
+Handeling: decubituspreventie; houdingsadvies gegeven.
+Observatie: Bloeddruk stabiel: 132/78.
+
+Behandeldatum: 21-03-2025
+Zorgverlener: L. Visser (verpleegkundige niveau 5)
+Handeling: compressietherapie beide onderbenen; zwachtels aangelegd.
+Observatie: Cliënt klaagt over vermoeidheid; rustmoment ingepland.
+
+Behandeldatum: 22-03-2025
+Zorgverlener: M. de Wit (verpleegkundige niveau 5)
+Handeling: bloeddrukmeting en polsfrequentie gecontroleerd.
+Observatie: Dochter aanwezig; familieoverleg gevoerd.
+
+Behandeldatum: 23-03-2025
+Zorgverlener: S. Jansen (verpleegkundige niveau 5)
+Handeling: insulinecontrole en subcutane injectie toegediend.
+Observatie: Dochter aanwezig; familieoverleg gevoerd.
+
+Behandeldatum: 24-03-2025
+Zorgverlener: H. Bakker (verpleegkundig specialist)
+Handeling: controle vitale functies uitgevoerd.
+Observatie: Cliënt klaagt over vermoeidheid; rustmoment ingepland.
+
+Behandeldatum: 26-03-2025
+Zorgverlener: K. van den Berg (verpleegkundige niveau 4)
+Handeling: decubituspreventie; houdingsadvies gegeven.
+Observatie: Huid oogt droog; hydraterende crème geadviseerd.
+
+Behandeldatum: 27-03-2025
+Zorgverlener: H. Bakker (verpleegkundig specialist)
+Handeling: stoma-verzorging; plaat en zak vervangen.
+Observatie: Cliënt geeft aan meer mobiel te zijn geworden.
+
+Behandeldatum: 29-03-2025
+Zorgverlener: A. Peters (verpleegkundige niveau 4)
+Handeling: wondverzorging rechterbovenbeen; wond geïnspecteerd.
+Observatie: Lichte roodheid rondom stoma, blijft geobserveerd.
+
+Behandeldatum: 30-03-2025
+Zorgverlener: M. de Wit (verpleegkundige niveau 5)
+Handeling: medicatie toegediend volgens voorschrift.
+Observatie: Geen bijzonderheden.
+
+Behandeldatum: 31-03-2025
+Zorgverlener: K. van den Berg (verpleegkundige niveau 4)
+Handeling: wondverzorging rechteronderbeen; verband vervangen.
+Observatie: Wond ziet er rustig uit, geen tekenen van infectie.
+
+Behandeldatum: 01-04-2025
+Zorgverlener: K. van den Berg (verpleegkundige niveau 4)
+Handeling: wondverzorging rechterbovenbeen; wond geïnspecteerd.
+Observatie: Geen bijzonderheden.
+
+Behandeldatum: 03-04-2025
+Zorgverlener: M. de Wit (verpleegkundige niveau 5)
+Handeling: controle vitale functies uitgevoerd.
+Observatie: Lichte roodheid rondom stoma, blijft geobserveerd.

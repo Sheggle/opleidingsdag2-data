@@ -1,0 +1,42 @@
+{
+  "client": "Mevr. J. van Dijk",
+  "indicatiesteller": "R. Janssen, wijkverpleegkundige",
+  "kwalificatie": "HBO-V niveau 5",
+  "datum_indicatie": "04-01-2025",
+  "ingangsdatum": "06-01-2025",
+  "einddatum": "06-07-2025",
+  "getekend_client": true,
+  "getekend_indicatiesteller": true,
+  "anamnese_aanwezig": true,
+  "diagnoses": [
+    "Verminderd vermogen tot zelfzorg (P: zelfzorgtekort bij wassen/kleden; E: beperkte mobiliteit en pijn na heupfractuur; S: kan onderlichaam niet zelfstandig wassen)",
+    "Risico op wondinfectie (P: infectierisico; E: operatiewond heup rechts; S: wond 8 cm, gehecht, lichte roodheid)",
+    "Valangst en verhoogd valrisico (P: vermijdingsgedrag; E: recente val met heupfractuur; S: vraagt begeleiding, vermijdt zelfstandig oefenen)"
+  ],
+  "smart_doelen": [
+    "Binnen 8 weken veilig douchen met hulpmiddelen, hulp alleen waar nog niet zelfstandig (evaluatie 17-02-2025)",
+    "Operatiewond binnen 4 weken gesloten en droog zonder infectietekenen",
+    "Binnen 6 weken zelfstandig en veilig met rollator van slaapkamer naar badkamer"
+  ],
+  "geindiceerde_zorg": [
+    {
+      "prestatiecode": "1000",
+      "zorgsoort": "Persoonlijke verzorging",
+      "frequentie_per_week": 5,
+      "minuten_per_bezoek": 30
+    },
+    {
+      "prestatiecode": "1002",
+      "zorgsoort": "Wondverzorging",
+      "frequentie_per_week": 3,
+      "minuten_per_bezoek": 20
+    },
+    {
+      "prestatiecode": "1000",
+      "zorgsoort": "Mobiliteitsbevordering en valpreventie",
+      "frequentie_per_week": 2,
+      "minuten_per_bezoek": 15
+    }
+  ],
+  "evaluatiemoment": "17-02-2025"
+}

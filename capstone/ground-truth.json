@@ -1,0 +1,21 @@
+{
+  "_kop": "Ground-truth voor de capstone-skelet (alleen 01-vandijk). Dit dossier is gegenereerd met tools/genereer-dossier.py: drie controles bevatten een geplant, los aanwijsbaar probleem, indicatie_volledig is in orde. De score op het antwoord (Ja/Nee) is niet genoeg — het echte criterium is of het bewijs het juiste probleem aanwijst (zie 'motivering'). De rapportage bevat bewust ruis (telefonisch contact, cliënt niet thuis, vitale controles, MDO) die NIET als verrichting telt.",
+  "01-vandijk": {
+    "indicatie_volledig": {
+      "antwoord": "Ja",
+      "motivering": "Indicatie 04-01-2025, ingangsdatum 06-01-2025 (binnen 5 werkdagen), getekend door cliënt en indicatiesteller (R. Janssen, HBO-V niveau 5). Bevat Omaha-assessment, PES-diagnoses, SMART-doelen, interventies en evaluatiemomenten."
+    },
+    "rapportage_compleet": {
+      "antwoord": "Nee",
+      "motivering": "Niet elke entry heeft alle verplichte velden. Ontbrekend: 09-01-2025 (Zorgverlener ontbreekt); 13-01-2025 (Tijd ontbreekt); 15-02-2025 (Zorgverlener ontbreekt); 31-01-2025 (Tijd ontbreekt). De periode zelf loopt zonder onverklaarde gaten door (weekenden zijn regulier)."
+    },
+    "rapportage_vs_declaratie": {
+      "antwoord": "Nee",
+      "motivering": "Declaratie bevat 10 verrichtingen Verpleging (1002), maar de rapportage telt 7 wondverzorging-bezoeken: 3 te veel gedeclareerd. Persoonlijke verzorging (1000) klopt wel: 98 gedeclareerd, 98 in de rapportage. Let op: telefonisch contact, 'cliënt niet thuis', vitale controles en MDO tellen niet als verrichting."
+    },
+    "indicatie_vs_rapportage": {
+      "antwoord": "Nee",
+      "motivering": "De indicatie schrijft drie zorgsoorten voor: persoonlijke verzorging (1000), wondverzorging (1002) en mobiliteitsbevordering/valpreventie (1000, 2x per week). De rapportage bevat geen enkele entry over mobiliteit, looptraining of valpreventie: een voorgeschreven zorgsoort is niet geleverd."
+    }
+  }
+}
